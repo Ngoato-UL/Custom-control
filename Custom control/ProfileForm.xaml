@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Custom_control.ProfileForm"
+             x:Name="this">
+
+    <Border Padding="15"
+            StrokeThickness="1"
+            Stroke="AliceBlue">
+            
+        <Border.StrokeShape>
+            <RoundRectangle CornerRadius="10"/>
+        </Border.StrokeShape>
+
+        <VerticalStackLayout>
+            <!--Images-->
+            <Image HeightRequest="10"
+                   WidthRequest="10"
+                   HorizontalOptions="Center"
+                   Source="{Binding ProfileImage, Source={x:Reference this}}"/>
+
+            <!--Name-->
+            <Entry Placeholder="Name"
+                   Text="{Binding Name, Source={x:Reference this}}"/>
+            
+            <!--Surname-->
+            <Entry Placeholder="Surname"
+                   Text="{Binding Surname, Source={x:Reference this}}"/>
+            
+            <!--Email-->
+            <Entry Placeholder="Email"
+                   Text="{Binding Email, Source={x:Reference this}}"/>
+            
+            <!--Save Button-->
+            <Button Text="Save"
+                    Clicked="Button_Clicked"/>
+
+        </VerticalStackLayout>
+    
+    </Border>
+
+</ContentView>
