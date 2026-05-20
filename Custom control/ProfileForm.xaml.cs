@@ -11,7 +11,7 @@ public partial class ProfileForm : ContentView
 	//BindableProperty
 
 	public static readonly BindableProperty ProfileImageProperty =
-		BindableProperty.Create(
+		BindableProperty.Create( 
 			nameof(ProfileImage),
 			typeof(ImageSource),
 			typeof(ProfileForm),
